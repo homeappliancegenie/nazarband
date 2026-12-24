@@ -1,0 +1,16 @@
+/* Nazar Guard: every picture and video stays blurred until it has been checked. */
+html:not(.ng-off) img:not([data-ng="clean"]):not([data-ng="masked"]),
+html:not(.ng-off) video:not([data-ng="live"]) {
+  filter: blur(28px) saturate(0.4) brightness(0.92) !important;
+  transition: filter 0.15s ease;
+}
+.ng-overlay {
+  position: fixed !important;
+  pointer-events: none !important;
+  z-index: 2147483646 !important;
+  display: none;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+}
+html.ng-off .ng-overlay { display: none !important; }

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><link rel="stylesheet" href="ui.css"><style>body{width:350px}.seg button{padding:7px 9px}</style></head>
+<body>
+  <div class="top">
+    <div class="brand"><img src="icons/icon48.png" alt=""><span>Nazar <b>Guard</b></span></div>
+    <p class="sub">Lowers your gaze for you — blurs people of the opposite gender in pictures and videos.</p>
+  </div>
+
+  <div id="needGender" class="card warn" hidden>Choose “I am” below to start protecting.</div>
+
+  <div class="card">
+    <div class="row">
+      <div><div class="label">Protection</div><div class="hint">Turn blurring on or off everywhere</div></div>
+      <label class="switch"><input type="checkbox" data-switch="enabled" aria-label="Protection"><span></span></label>
+    </div>
+    <div class="row">
+      <div class="label">I am</div>
+      <div class="seg" data-seg="gender" style="width:170px"><button data-v="male">Man</button><button data-v="female">Woman</button></div>
+    </div>
+    <div class="row">
+      <div><div class="label">Blur when not sure</div><div class="hint">Face hidden, far away or unclear</div></div>
+      <label class="switch"><input type="checkbox" data-switch="blurUnsure" aria-label="Blur when not sure"><span></span></label>
+    </div>
+    <div class="row">
+      <div class="label">Blur strength</div>
+      <div class="seg" data-seg="strength"><button data-v="1">Light</button><button data-v="2">Medium</button><button data-v="3">Strong</button></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="row">
+      <div><div class="label">On this site</div><div class="hint" id="site">—</div></div>
+      <label class="switch"><input type="checkbox" id="siteOn" aria-label="Protect this site"><span></span></label>
+    </div>
+  </div>
+
+  <p class="stat"><b id="count">0</b> people blurred so far</p>
+  <script type="module" src="popup.js"></script>
+</body>
+</html>
